@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Yenus Ibrahim Ayalew</h1>
-<h3 align="center">Health Data Scientist | Health Data Engineer | Digital Health Enthusiast</h3>
+<h3 align="center">Data Scientist(Health) | Data Engineer(Health) | Machine Learning Reseracher</h3>
 <h4 align="center">MSc Data Science for Public Policy @ Hertie School Berlin | Health Data Spaces Intern @ GIZ</h4>
 
 <p align="left">
