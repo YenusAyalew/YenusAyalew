@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Yenus Ibrahim Ayalew</h1>
-<h3 align="center">Data Scientist (Health) | Data Engineer (Health) | Machine Learning Research</h3>
-<h4 align="center">MSc Data Science for Public Policy @ Hertie School Berlin | Health Data Spaces Intern @ GIZ</h4>
+<h3 align="center">Health Data Science | Biostatistics | Public Health Research | Causal Inference</h3>
+<h4 align="center">MSc Data Science for Public Policy @ Hertie School Berlin | MPH | Health Data Spaces Intern @ GIZ</h4>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=YenusAyalew&label=Profile%20views&color=1F4E79&style=flat" alt="YenusAyalew" />
@@ -10,41 +10,50 @@
 
 ## 🌍 About Me
 
-I'm a health data scientist working at the intersection of clinical data, interoperability standards, and public health policy. My background spans building EMR pipelines in low-resource settings, profiling data to global health standards, and running real-world evidence analyses on health records.
+I'm a health data scientist with a public health statistics and research background (MPH in Health Service Management). I work with clinical and health records, from EMR data capture and standards mapping to analysis, and use biostatistics and causal inference to ask not only what is associated with an outcome but what actually changes it.
 
-I was part of the on-site implementation of an **OpenMRS-based EMR system** at a hospital in Ethiopia — configuring **HL7 FHIR R4** interfaces, mapping clinical data to **LOINC** and **SNOMED CT** terminologies, and supporting the ETL pipeline that took paper records into a structured clinical data repository.
+I helped implement an **OpenMRS-based EMR system** at a hospital in Ethiopia (**HL7 FHIR R4**, **LOINC**, **SNOMED CT**, ETL from paper records). Today I work at **GIZ** on health data interoperability across four African countries.
 
-I'm also exploring the **OMOP Common Data Model** and the **OHDSI** ecosystem — tools like CohortDiagnostics, FeatureExtraction, and PatientLevelPrediction — as they relate to cohort characterisation and federated real-world evidence research.
-
-Right now I'm interning at **GIZ**, working on health data interoperability and federated data architecture across four African countries.
+**Currently looking for:** a 6-month internship in Biostatistics and Data Sciences / Clinical Development, available full time from January 2027.
 
 ---
 
 ## 🔬 Technical Focus
 
-- 📦 **OHDSI / OMOP CDM** (exploratory) — familiarity with CohortDiagnostics, FeatureExtraction, and PatientLevelPrediction concepts for federated RWE studies
-- 🔗 **Health Interoperability** — HL7 FHIR R4 profiling, SNOMED CT, LOINC, ICD-10, OpenHIE, HAPI FHIR, OpenMRS, DHIS2
-- 🏗️ **Data Engineering** — ETL pipelines, clinical data repositories, data quality assessment, OMOP CDM mapping
-- 🤖 **Machine Learning** — supervised/unsupervised learning, neural networks, boosting, explainable AI (SHAP/LIME), uncertainty quantification
-- 📐 **Causal Inference** — DiD, staggered DiD (Callaway-Sant'Anna), Goodman-Bacon decomposition, IV estimation
-- 🧮 **Data Structures & Algorithms** — complexity analysis, matrix operations, Strassen's algorithm, Flask API development
-- 📊 **Statistical Modelling** — regression, survival analysis, systematic reviews, meta-analysis (PRISMA)
+- 🏥 **Clinical data science**: EMR ETL, FHIR R4, SNOMED CT, LOINC, ICD-10, OpenMRS, DHIS2, OMOP CDM and OHDSI tools
+- 📊 **Biostatistics**: regression, survival analysis, meta-analysis, discrete choice experiments
+- 🎯 **Causal inference**: DiD, staggered DiD (Callaway-Sant'Anna), Goodman-Bacon decomposition, IV
+- 💻 **Statistical software**: R, Stata and SPSS, alongside Python
+- 🔁 **Reproducible workflows**: pytest, GitHub Actions CI, Git
+- 🤖 **Machine learning**: boosting, neural networks, SHAP/LIME
+- 🔐 **Regulation**: GDPR, EU AI Act, European Health Data Space
 
 ---
 
 ## 🗂️ Featured Projects
 
-### 🩺 [SCREAM — Diabetes Risk Prediction App](https://github.com/hertie-dsa-26/project-scream)
-Flask/Python app predicting diabetes risk using CDC BRFSS dataset (400k+ observations). Includes logistic regression, feature engineering, EDA, model evaluation (ROC-AUC, precision, recall), and interactive visualizations.
+### 🩺 [SCREAM: Diabetes Risk Prediction App](https://github.com/hertie-dsa-26/project-scream)
+Diabetes risk prediction on CDC BRFSS data (400k+ observations): feature engineering, ROC-AUC evaluation, interpretability, automated tests, CI and a Flask app.
 
 ### ⚖️ [Castle Doctrine Replication & Extension](https://github.com/YenusAyalew/Castle-doctrine-replication)
-Replication and extension of Cheng & Hoekstra (2013) in R. Includes Goodman-Bacon decomposition, Callaway-Sant'Anna staggered DiD estimator, and heterogeneous treatment effects analysis.
+R replication of Cheng & Hoekstra (2013), comparing two-way fixed effects with staggered DiD (Callaway-Sant'Anna), Goodman-Bacon decomposition and heterogeneous effects.
 
-### 📊 [R Flexdashboard — Interactive Dashboards](https://github.com/YenusAyalew/5-R-Project-Dashboard-Building)
-Interactive R dashboards using Flexdashboard — combining ggplot2 visualizations, summary tables, and dynamic reporting for real datasets.
+### 📄 [Systematic Review & Meta-Analysis: Mother-to-Child HIV Transmission Knowledge](https://doi.org/10.1186/s13643-026-03099-9)
+*Systematic Reviews* (2026), as researcher at Arba Minch University. PROSPERO CRD42024620895, PRISMA 2020. Screening and extraction in **Covidence** (two reviewers, a third for conflicts), **JBI** quality appraisal, and **Stata 18** random-effects pooling of proportions with the **Freeman-Tukey double arcsine transformation** (37 studies, 824,230 participants). **I²**, subgroup analyses, meta-regression, leave-one-out sensitivity analysis, funnel plot and Egger's test.
 
-### 🦠 [COVID-19 in Berlin](https://github.com/YenusAyalew/COVID-19-in-Berlin)
-Analysis of official COVID-19 data from Landesamt für Gesundheit und Soziales Berlin (LAGeSo) — weekly and age-specific case counts, new cases, and trend visualizations.
+### 📄 [Cross-Sectional Study: Telemedicine Readiness of Health Professionals](https://doi.org/10.3389/fdgth.2025.1554199)
+*Frontiers in Digital Health* (2025). Multi-center study of 417 health professionals: sample size calculation, proportional allocation with simple random sampling, KoboToolbox, Cronbach's alpha, and **SPSS 26** bivariable and multivariable logistic regression (adjusted odds ratios), VIF and Hosmer-Lemeshow test.
+
+### 📄 Discrete Choice Experiment: Community Preferences for Primaquine Regimens
+Under review at *The Lancet Regional Health – Africa*. Researcher and **data manager** at Arba Minch University (September 2024, six months) on a study centred on a malaria clinical trial.
+
+### 📄 [Co-Designing Adolescent SRH Services in Southern Ethiopia](https://doi.org/10.64898/2026.01.13.26344084)
+*medRxiv* preprint, under review at *PLOS Global Public Health*. Human-centered design study with 63 participants: thematic analysis, triangulation and feasibility-impact prioritisation.
+
+### 🌍 [Learn Digital Health and Interoperability](https://digital-health-africa-project.github.io/learn-digital-health-and-interoperability/)
+Open-source, searchable learning hub (Digital Health Africa Project) on health data standards, interoperability architecture, governance and the African and European Health Data Spaces, with English and French descriptions. Contributor, built with JavaScript, HTML and CSS.
+
+**More:** [R Flexdashboard dashboards](https://github.com/YenusAyalew/5-R-Project-Dashboard-Building) | [COVID-19 in Berlin](https://github.com/YenusAyalew/COVID-19-in-Berlin)
 
 ---
 
@@ -58,6 +67,12 @@ Analysis of official COVID-19 data from Landesamt für Gesundheit und Soziales B
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="30" height="30" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="30" height="30" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" width="30" height="30" /> &nbsp;
+  <br/><br/>
+
+  <b>📈 Statistical Software</b><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="30" height="30" /> &nbsp;
+  <img src="https://img.shields.io/badge/Stata-1A5F91?style=for-the-badge" alt="Stata" height="28" /> &nbsp;
+  <img src="https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge" alt="SPSS" height="28" />
   <br/><br/>
 
   <b>🔬 OHDSI / OMOP Ecosystem</b><br/>
@@ -103,27 +118,6 @@ Analysis of official COVID-19 data from Landesamt für Gesundheit und Soziales B
 
 ---
 
-## 🎓 Relevant Coursework (Hertie School, 2025–2026)
-
-| Course | Key Topics |
-|---|---|
-| **Machine Learning**  | Neural networks, CNNs, RNNs, boosting, SHAP/LIME, conformal inference, Gaussian processes, unsupervised learning |
-| **Causal Inference** | DiD, staggered DiD, Callaway-Sant'Anna, Goodman-Bacon decomposition, IV estimation, collider bias |
-| **Data Structures & Algorithms** | Algorithm complexity, matrix multiplication, Strassen's algorithm, Flask API development |
-| **Data Engineering** | ETL pipelines, SQL, database design, reproducible workflows |
-| **Law & Governance of Data** | GDPR, AI Act, international data regulation |
-
----
-
-## 📚 Selected Publications
-
-1. **Ayalew YI et al.** Health professionals' readiness for telemedicine implementation in public hospitals, South Ethiopia. *Frontiers in Digital Health*, 2025. [doi:10.3389/fdgth.2025.1554199](https://doi.org/10.3389/fdgth.2025.1554199)
-2. **Belete AG, Shimbre MS, Ibrahim Y et al.** Knowledge of reproductive-age women about MTCT of HIV: systematic review and meta-analysis. *Systematic Reviews*, 2026;15(1):96. [doi:10.1186/s13643-026-03099-9](https://doi.org/10.1186/s13643-026-03099-9) · PMID: 41703666 · PROSPERO: CRD42024620895
-3. **Sidamo NB, ..., Ibrahim Y et al.** Co-Designing an Integrated Intervention Package to Strengthen Adolescent SRH Services in Southern Ethiopia. *medRxiv*, Jan 2026. [doi:10.64898/2026.01.13.26344084](https://doi.org/10.64898/2026.01.13.26344084) — *Under review: PLOS Global Public Health*
-4. **Degaga TS, Ibrahim Y et al.** Community preferences for different primaquine regimens for Plasmodium vivax malaria: Evidence from a Discrete Choice Experiment. *Target: The Lancet Regional Health – Africa* (Under review, 2026)
-
----
-
 ## 🌐 Connect with Me
 
 <p align="left">
@@ -138,4 +132,4 @@ Analysis of official COVID-19 data from Landesamt für Gesundheit und Soziales B
 
 ---
 
-<h3 align="center">Open to opportunities in Health Data Science and Real World Evidence from October 2026 🌍</h3>
+<h3 align="center">Open to internships and roles in Clinical Data Science, Biostatistics and Real World Evidence from January 2027 🌍</h3>
