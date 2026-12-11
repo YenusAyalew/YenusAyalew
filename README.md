@@ -12,9 +12,7 @@
 
 I'm a health data scientist with a public health statistics and research background (MPH in Health Service Management). I work with clinical and health records, from EMR data capture and standards mapping to analysis, and use biostatistics and causal inference to ask not only what is associated with an outcome but what actually changes it.
 
-I helped implement an **OpenMRS-based EMR system** at a hospital in Ethiopia (**HL7 FHIR R4**, **LOINC**, **SNOMED CT**, ETL from paper records). Today I work at **GIZ** on health data interoperability across four African countries.
-
-**Currently looking for:** a 6-month internship in Biostatistics and Data Sciences / Clinical Development, available full time from January 2027.
+I worked as a **health data researcher** on a systematic review and meta-analysis, a telemedicine readiness survey and an adolescent SRH co-design study, and as **author and data manager** for discrete choice analysis research at the Arba Minch University Hospital clinical trial site.
 
 ---
 
@@ -25,7 +23,7 @@ I helped implement an **OpenMRS-based EMR system** at a hospital in Ethiopia (**
 - 🎯 **Causal inference**: DiD, staggered DiD (Callaway-Sant'Anna), Goodman-Bacon decomposition, IV
 - 💻 **Statistical software**: R, Stata and SPSS, alongside Python
 - 🔁 **Reproducible workflows**: pytest, GitHub Actions CI, Git
-- 🤖 **Machine learning**: boosting, neural networks, SHAP/LIME
+- 🤖 **Machine learning**: logistic regression, random forests, gradient boosting, neural networks, cross-validation, ROC-AUC evaluation, SHAP/LIME
 - 🔐 **Regulation**: GDPR, EU AI Act, European Health Data Space
 
 ---
@@ -45,7 +43,7 @@ R replication of Cheng & Hoekstra (2013), comparing two-way fixed effects with s
 *Frontiers in Digital Health* (2025). Multi-center study of 417 health professionals: sample size calculation, proportional allocation with simple random sampling, KoboToolbox, Cronbach's alpha, and **SPSS 26** bivariable and multivariable logistic regression (adjusted odds ratios), VIF and Hosmer-Lemeshow test.
 
 ### 📄 Discrete Choice Experiment: Community Preferences for Primaquine Regimens
-Under review at *The Lancet Regional Health – Africa*. Researcher and **data manager** at Arba Minch University (September 2024, six months) on a study centred on a malaria clinical trial.
+Under review at *The Lancet Regional Health – Africa*. Author and **data manager** (September 2024, six months) at the Arba Minch University Hospital clinical trial site, on a study centred on a malaria clinical trial.
 
 ### 📄 [Co-Designing Adolescent SRH Services in Southern Ethiopia](https://doi.org/10.64898/2026.01.13.26344084)
 *medRxiv* preprint, under review at *PLOS Global Public Health*. Human-centered design study with 63 participants: thematic analysis, triangulation and feasibility-impact prioritisation.
@@ -53,7 +51,7 @@ Under review at *The Lancet Regional Health – Africa*. Researcher and **data m
 ### 🌍 [Learn Digital Health and Interoperability](https://digital-health-africa-project.github.io/learn-digital-health-and-interoperability/)
 Open-source, searchable learning hub (Digital Health Africa Project) on health data standards, interoperability architecture, governance and the African and European Health Data Spaces, with English and French descriptions. Contributor, built with JavaScript, HTML and CSS.
 
-**More:** [R Flexdashboard dashboards](https://github.com/YenusAyalew/5-R-Project-Dashboard-Building) | [COVID-19 in Berlin](https://github.com/YenusAyalew/COVID-19-in-Berlin)
+**More:** [R Flexdashboard dashboards](https://github.com/YenusAyalew/5-R-Project-Dashboard-Building)
 
 ---
 
@@ -70,7 +68,6 @@ Open-source, searchable learning hub (Digital Health Africa Project) on health d
   <br/><br/>
 
   <b>📈 Statistical Software</b><br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="30" height="30" /> &nbsp;
   <img src="https://img.shields.io/badge/Stata-1A5F91?style=for-the-badge" alt="Stata" height="28" /> &nbsp;
   <img src="https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge" alt="SPSS" height="28" />
   <br/><br/>
