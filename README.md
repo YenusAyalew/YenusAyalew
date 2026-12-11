@@ -49,7 +49,7 @@ Under review at *The Lancet Regional Health – Africa*. Author and **data manag
 *medRxiv* preprint, under review at *PLOS Global Public Health*. Human-centered design study with 63 participants: thematic analysis, triangulation and feasibility-impact prioritisation.
 
 ### 🌍 [Learn Digital Health and Interoperability](https://digital-health-africa-project.github.io/learn-digital-health-and-interoperability/)
-Open-source, searchable learning hub (Digital Health Africa Project) on health data standards, interoperability architecture, governance and the African and European Health Data Spaces, with English and French descriptions. Contributor, built with JavaScript, HTML and CSS.
+Open-source, searchable learning hub (Digital Health Africa Project) on health data standards, interoperability architecture, governance and the African and European Health Data Spaces, in English and French. Built and maintained by me with JavaScript, HTML and CSS.
 
 **More:** [R Flexdashboard dashboards](https://github.com/YenusAyalew/5-R-Project-Dashboard-Building)
 
