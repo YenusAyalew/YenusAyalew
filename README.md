@@ -12,7 +12,7 @@
 
 I'm a health data scientist with a public health statistics and research background (MPH in Health Service Management). I work with clinical and health records, from EMR data capture and standards mapping to analysis, and use biostatistics and causal inference to ask not only what is associated with an outcome but what actually changes it.
 
-I worked as a **researcher** on different research programs, including a systematic review and meta-analysis and an adolescent SRH co-design study. I also worked as **author and data manager** for discrete choice analysis research at the Arba Minch University Hospital clinical trial site.
+I worked as a **researcher** on different research programs, including a systematic review and meta-analysis and an adolescent SRH co-design study. I also worked as **Data manager and co-author** for discrete choice analysis research at the Arba Minch University Hospital clinical trial site.
 
 ---
 
